@@ -15,7 +15,7 @@ In March 2026 a battery overheated three days after it was installed. Eight risk
 
 Solvi's answer is to track the conditions before incidents happen. Each battery job gets a risk score from leading indicators, such as a damaged delivery, an expired subcontractor prequalification, a cold battery or a missing safe job analysis. Red and yellow jobs need an action before work starts.
 
-The gold layer shows the effect. Before the rule, red jobs had about 17 events per 100 jobs. After, about 8.
+The gold layer shows the effect. Before the rule, red jobs had about 15 events per 100 jobs, against 2 for green ones. Across all jobs, events fell from about 6 to 1 per 100 after the rule.
 
 ## How it is built
 
