@@ -19,6 +19,17 @@ The deviation assistant:
 
 The portfolio: AI use cases for Solvi, a business case for the assistant, governance and a roadmap.
 
+## How to run
+
+```
+python generator/generate.py     Solvi's data
+python solviai/makedata.py       500 deviations and their answer key in solviai/data/
+```
+
+`deviations.csv` holds the deviations as a field worker writes them. `truth.csv` holds what each text
+really says: event, root cause, action, procedure section and any planted personal data. It is the answer
+key for scoring, and no model sees it. The procedures are in `solviai/procedures/`.
+
 ## Keys
 
 Azure keys live in `solviai/.env` on your own machine. Git ignores `.env` files, and no key goes in the repo.
