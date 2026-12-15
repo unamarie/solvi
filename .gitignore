@@ -8,3 +8,6 @@ print/
 FAIR.md
 IDEAS.md
 fabric/__pycache__/
+
+# keys stay on this computer
+.env
