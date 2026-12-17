@@ -22,8 +22,9 @@ The portfolio: AI use cases for Solvi, a business case for the assistant, govern
 ## How to run
 
 ```
-python generator/generate.py     Solvi's data
-python solviai/makedata.py       500 deviations and their answer key in solviai/data/
+python generator/generate.py                Solvi's data
+python solviai/makedata.py                  500 deviations and their answer key in solviai/data/
+python solviai/evals/scoreanonymise.py      scores the anonymisation step against the answer key
 ```
 
 `deviations.csv` holds the deviations as a field worker writes them. `truth.csv` holds what each text
